@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyi
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+
+# Logs
+*.log
+*.log.*
+
+# Private keys and sensitive data
+token_mint.txt
+wallet_example.txt
+wallet_info.txt
+*.key
+*.pem
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.bak
+*.backup

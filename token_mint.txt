@@ -1,0 +1,3 @@
+Token Name: DebtCrusher
+Ticker: DCRSH
+Mint Address: HJ5GD32SLKnDyQEShAEGn2Y4yrta5ZPuEkzpUhAX7DNT
